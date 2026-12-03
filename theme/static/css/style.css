@@ -1,0 +1,24 @@
+/* Simple look based on the old Squarespace site: centered, wide-spaced title. */
+:root { --text: #333; --heading: #111; --muted: #999; --link: #111; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; padding: 0 16px; background: #fff; color: var(--text);
+  font-family: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif;
+  font-size: 15px; line-height: 1.8;
+}
+a { color: var(--link); }
+.site-header { text-align: center; padding: 72px 0 40px; }
+.site-title { margin: 0; font-size: clamp(32px, 6vw, 64px); font-weight: 600;
+  letter-spacing: 0.15em; text-transform: uppercase; color: var(--heading); }
+.site-title a { color: inherit; text-decoration: none; }
+.site-nav { margin-top: 36px; }
+.site-nav a { margin: 0 12px; font-size: 13px; letter-spacing: 0.2em;
+  text-transform: uppercase; text-decoration: none; color: #555; }
+.site-nav a.active, .site-nav a:hover { color: var(--muted); }
+.content { max-width: 800px; margin: 0 auto; padding-bottom: 64px; }
+h2 { color: var(--heading); font-size: 21px; margin: 40px 0 16px; }
+.page-about { max-width: 520px; margin: 0 auto; }
+.page-about h2:first-of-type { text-align: center; }
+.page-about img { display: block; margin: 24px auto; max-width: 100%; height: auto; }
+.page-publications p { margin: 0 0 24px; }
+.site-footer { text-align: center; color: var(--muted); font-size: 12px; padding: 32px 0; }
