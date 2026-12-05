@@ -17,19 +17,19 @@ save_as: publications/index.html
 
 ## Publication List
 
-19\. [High-Precision Single-Molecule Characterization of the Folding of an HIV RNA Hairpin by Atomic Force Microscopy](https://pubs.acs.org/doi/10.1021/acs.nanolett.8b02597)  
+19\. [High-Precision Single-Molecule Characterization of the Folding of an HIV RNA Hairpin by Atomic Force Microscopy](https://doi.org/10.1021/acs.nanolett.8b02597)  
 **Robert Walder**, William J. Van Patten, Dustin B. Ritchie, Rebecca K. Montange, Ty W. Miller, Michael T. Woodside, and Thomas T. Perkins  
 Nano Letters, 18 (10), 6318-6325 (2018)
 
-18\. [Going Vertical to Improve the Accuracy of Atomic Force Microscopy Based Single-Molecule Force Spectroscopy](http://pubs.acs.org/doi/pdf/10.1021/acsnano.7b05721)  
+18\. [Going Vertical to Improve the Accuracy of Atomic Force Microscopy Based Single-Molecule Force Spectroscopy](https://doi.org/10.1021/acsnano.7b05721)  
 **Robert Walder**, William J. Van Patten, Ayush Adhikari, and Thomas T. Perkins  
 ACS Nano, 12 (1), 198-207 (2018)
 
-17\. [Improved Free-Energy Landscape Quantification Illustrated with a Computationally Designed Protein-Ligand Interaction](http://onlinelibrary.wiley.com/doi/10.1002/cphc.201701147/abstract)  
+17\. [Improved Free-Energy Landscape Quantification Illustrated with a Computationally Designed Protein-Ligand Interaction](https://doi.org/10.1002/cphc.201701147)  
 William J. Van Patten+, **Robert Walder**+, Ayush Adhikari, Christine E. Tinberg, David Baker, and Thomas T. Perkins  
 Chem Phys Chem, 19 (1), 19-23 (2018)
 
-16\. [Rapid Characterization of a Mechanically Labile α-helical Protein Enabled by Efficient Site-Specific Bioconjugation](http://pubs.acs.org/doi/10.1021/jacs.7b02958)  
+16\. [Rapid Characterization of a Mechanically Labile α-helical Protein Enabled by Efficient Site-Specific Bioconjugation](https://doi.org/10.1021/jacs.7b02958)  
 **Robert Walder+**, Marc-Andre LeBlanc+, William John Van Patten, Devin Edwards, Jacob A Greenberg, Ayush Adhikari, Stephen R. Okoniewski, Ruby May Arana Sullan, David Rabuka, Marcelo Carlos Sousa, and Thomas T. Perkins  
 Journal of the American Chemical Society, 139 (29), 9867–9875 (2017)
 
