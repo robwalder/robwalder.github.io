@@ -7,7 +7,7 @@ save_as: index.html
 
 ## Current role
 
-Robert Walder is a **Staff Scientist at [Illumina](https://www.illumina.com/)** in Boulder, Colorado. He works in assay R&D for high-plex proteomics on the SomaScan platform. SomaScan uses SOMAmer reagents, which are aptamers with chemical modifications, to measure thousands of proteins in one sample.
+Robert Walder is a **Staff Scientist at [Illumina](https://www.illumina.com/)** in Boulder, Colorado. He works on the assay development team for the next version of SomaSeq.
 
 Rob joined SomaLogic in 2022 and has worked on the same proteomics team since then. The company changed owners two times: Standard BioTools bought SomaLogic, and Illumina then bought it from Standard BioTools. During this time, Rob moved from Scientist to Senior Scientist and then to Staff Scientist.
 
