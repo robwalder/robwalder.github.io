@@ -5,12 +5,15 @@ save_as: publications/index.html
 
 ## Publication Stats
 
-Citations: 857  
-h-index: 16  
-i10-index: 19  
-Number of Publications: 19  
-First author (or co-first author,+) publications: 15  
-Citation stats from Google Scholar, December 2026. [Google Scholar profile](https://scholar.google.com/citations?user=eGoPu6AAAAAJ&hl=en&oi=ao)
+<div class="stats">
+<div class="stat"><span class="num">857</span><span class="label">Citations</span></div>
+<div class="stat"><span class="num">16</span><span class="label">h-index</span></div>
+<div class="stat"><span class="num">19</span><span class="label">i10-index</span></div>
+<div class="stat"><span class="num">19</span><span class="label">Publications</span></div>
+<div class="stat"><span class="num">15</span><span class="label">First or co-first author (+)</span></div>
+</div>
+
+<p class="stats-note">Citation stats from <a href="https://scholar.google.com/citations?user=eGoPu6AAAAAJ&amp;hl=en">Google Scholar</a>, December 2026.</p>
 
 ## Publication List
 

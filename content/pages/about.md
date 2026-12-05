@@ -2,8 +2,11 @@ Title: About
 Slug: about
 URL: 
 save_as: index.html
+Role: Staff Scientist · Illumina
+Tagline: Proteomics assay development, biosensors and single-molecule biophysics. Boulder, Colorado.
+Photo: images/profile-photo.png
 
-![Robert Walder]({static}/images/profile-photo.png)
+<section class="card" markdown="1">
 
 ## Current role
 
@@ -17,19 +20,19 @@ Rob joined SomaLogic in 2022 and has worked on the same proteomics team since th
 | 2025 – 2026 | Senior Scientist | SomaLogic (Standard BioTools) |
 | 2022 – 2025 | Scientist 1, Scientist 2 | SomaLogic (Standard BioTools from 2024) |
 
+</section>
+
 ## Earlier career
 
-- **OptiEnz Sensors** (2018 – 2022): Senior Scientist, then Director of R&D. Optical biosensors for biopharma, biotech and beverage applications.
-- **NIST / JILA** (2012 – 2018): NRC Postdoctoral Fellow in Thomas Perkins' lab. Single-molecule biophysics, force spectroscopy and protein/RNA folding.
-- **University of Colorado Boulder** (2008 – 2012): Postdoctoral researcher in Daniel Schwartz's group. Single-molecule tracking at surfaces and interfaces.
+<ul class="timeline" markdown="1">
+<li markdown="1">**OptiEnz Sensors** (2018 – 2022): Senior Scientist, then Director of R&D. Optical biosensors for biopharma, biotech and beverage applications.</li>
+<li markdown="1">**NIST / JILA** (2012 – 2018): NRC Postdoctoral Fellow in Thomas Perkins' lab. Single-molecule biophysics, force spectroscopy and protein/RNA folding.</li>
+<li markdown="1">**University of Colorado Boulder** (2008 – 2012): Postdoctoral researcher in Daniel Schwartz's group. Single-molecule tracking at surfaces and interfaces.</li>
+</ul>
 
 ## Education
 
-- Ph.D., Physics, University of California, Irvine (2008)
-- B.S., Physics, University of Texas at Austin (2003)
-
-## Contact
-
-LinkedIn: [linkedin.com/in/robwalder](https://www.linkedin.com/in/robwalder)  
-ResearchGate: [researchgate.net/profile/Robert_Walder](https://www.researchgate.net/profile/Robert_Walder)  
-GitHub: [github.com/robwalder](https://github.com/robwalder)
+<ul class="timeline" markdown="1">
+<li markdown="1">**Ph.D., Physics**, University of California, Irvine (2008)</li>
+<li markdown="1">**B.S., Physics**, University of Texas at Austin (2003)</li>
+</ul>

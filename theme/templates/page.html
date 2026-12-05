@@ -1,6 +1,21 @@
 {% extends "base.html" %}
-{% block title %}{% if page.slug == "about" %}{{ SITENAME }}{% else %}{{ page.title }} — {{ SITENAME }}{% endif %}{% endblock %}
+{% block title %}{% if page.slug == "about" %}{{ SITENAME }}{% else %}{{ page.title }} · {{ SITENAME }}{% endif %}{% endblock %}
 {% block content %}
+{% if page.slug == "about" %}
+<section class="hero">
+  <img class="hero-photo" src="{{ SITEURL }}/{{ page.photo }}" alt="Photo of {{ AUTHOR }}" width="176" height="176">
+  <div class="hero-text">
+    <p class="eyebrow">{{ page.role }}</p>
+    <h1>{{ AUTHOR }}, Ph.D.</h1>
+    <p class="tagline">{{ page.tagline }}</p>
+    <ul class="links">
+      {% for name, link in SOCIAL %}<li><a class="pill" href="{{ link }}" rel="noopener">{{ name }}</a></li>{% endfor %}
+    </ul>
+  </div>
+</section>
+{% else %}
+<header class="page-head"><h1>{{ page.title }}</h1></header>
+{% endif %}
 <article class="page page-{{ page.slug }}">
   {{ page.content }}
 </article>
