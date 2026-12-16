@@ -4,7 +4,7 @@ URL:
 save_as: index.html
 Role: Staff Scientist · Illumina
 Tagline: Proteomics assay development, biosensors and single-molecule biophysics. Boulder, Colorado.
-Photo: images/profile-photo.png
+Photo: images/profile-photo.jpg
 
 <section class="card" markdown="1">
 
