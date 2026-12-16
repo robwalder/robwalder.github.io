@@ -91,6 +91,15 @@ tbody tr:first-child td { color: var(--heading); font-weight: 600; }
 }
 .timeline li:last-child { margin-bottom: 0; }
 
+/* Research interests grid */
+.interests { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.interest {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow); padding: 18px 20px; border-top: 3px solid var(--accent);
+}
+.interest h3 { margin: 0 0 6px; font-size: 16px; font-weight: 650; }
+.interest p { margin: 0; font-size: 14px; line-height: 1.6; color: var(--muted); }
+
 /* Publications */
 .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 12px; margin: 0 0 12px; }
 .stat {
