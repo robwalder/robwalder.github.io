@@ -22,6 +22,17 @@ Rob joined SomaLogic in 2022 and has worked on the same proteomics team since th
 
 </section>
 
+## Research interests
+
+<div class="interests">
+<div class="interest"><h3>High-plex proteomics</h3><p>Assay development for affinity-based protein measurement at scale, now for SomaSeq.</p></div>
+<div class="interest"><h3>Biosensors</h3><p>Optical sensors for biopharma, biotech and beverage applications.</p></div>
+<div class="interest"><h3>Single-molecule biophysics</h3><p>AFM force spectroscopy of protein and RNA folding and free-energy landscapes.</p></div>
+<div class="interest"><h3>Surfaces and interfaces</h3><p>Single-molecule tracking and super-resolution mapping of molecules at interfaces.</p></div>
+<div class="interest"><h3>Precision instrumentation</h3><p>Ultra-stable measurement platforms and better accuracy for single-molecule tools.</p></div>
+<div class="interest"><h3>Data analysis and machine learning</h3><p>Quantitative analysis of large measurement datasets in Python.</p></div>
+</div>
+
 ## Earlier career
 
 <ul class="timeline" markdown="1">
