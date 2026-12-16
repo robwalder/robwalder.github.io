@@ -12,7 +12,7 @@ pelican content -s pelicanconf.py -o output -l   # opens http://localhost:8000
 ## Layout
 - `content/pages/about.md`: home page (`/`). `/about` redirects to `/`.
 - `content/pages/publications.md`: `/publications/`.
-- `content/images/profile-photo.png`: the one site image.
+- `content/images/profile-photo.jpg`: the one site image.
 - `theme/`: small custom theme (`templates/`, `static/css/style.css`).
 - `.github/workflows/pages.yml`: builds with `publishconf.py` and deploys on every push to `main`.
 
